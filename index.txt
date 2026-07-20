@@ -1,1 +1,5 @@
+ feature-branch-2
 This is line 1 modified by Branch 2, causing a conflict.
+
+This is line 1 modified by Branch 1
+main
